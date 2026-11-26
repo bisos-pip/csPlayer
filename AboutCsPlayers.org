@@ -91,10 +91,10 @@ There are currently 4 primary csPlayer types. More can be added.
 
 Through your browser, you can construct CS Command lines and then execute them.
 
-The address of csLineInvoker is: [[http://csLineInvoker.here]].
+The address of csLineInvoker is: [[http://csLineInvoker.internal]].
 
 The broader csPlayer web services that inclues the csLineInvoker is:
- [[http://csPlayerUi.here]]
+ [[http://csPlayerUi.internal]]
 
 ** Blee (Emacs Environment) Based csPlayer
 
@@ -126,13 +126,13 @@ just running command-lines to accomplish what she wants.
 
 We use the model and terminology of Invoker/Performer instead of the colloquial  Client/Server model.
 
-A Django DRF is running at  [[http://csPlayerPerformer.here/admin]]
+A Django DRF is running at  [[http://csPlayerPerformer.internal/admin]]
 
-The csPalyerPerformer.here includes a Library extension model through which sets of
-CSXUs can be added to the scope of csPalyerPerformer.here.
+The csPalyerPerformer.internal includes a Library extension model through which sets of
+CSXUs can be added to the scope of csPalyerPerformer.internal.
 
-Addition of libraries to the csPalyerPerformer makes them visible at  [[http://csLineInvoker.here]]
-and  [[http://csPlayerUi.here]].
+Addition of libraries to the csPalyerPerformer makes them visible at  [[http://csLineInvoker.internal]]
+and  [[http://csPlayerUi.internal]].
 
 The scope of operations  supported by csPlayerPerformer is not just those used by csLineInvoker.
 
